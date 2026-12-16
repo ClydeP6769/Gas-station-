@@ -3,7 +3,7 @@
 A Unity game where you walk into a gas station, place items on the counter, and the Isopod rings you up.
 
 ## Installation
-# 1. Download .exe 
+# 1. Download "Gas Station" folder
 # 2. Run .exe
 ## Usage
 
